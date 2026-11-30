@@ -1,0 +1,280 @@
+$date
+	Mon Nov 30 15:02:25 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module itype_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module dut $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 1 # reg_we $end
+$var wire 32 $ rd2 [31:0] $end
+$var wire 32 % rd1 [31:0] $end
+$var wire 32 & pc_next [31:0] $end
+$var wire 32 ' pc [31:0] $end
+$var wire 32 ( instr [31:0] $end
+$var wire 32 ) imm [31:0] $end
+$var wire 1 * alu_src $end
+$var wire 32 + alu_result [31:0] $end
+$var wire 4 , alu_ctrl [3:0] $end
+$var wire 32 - alu_b [31:0] $end
+$scope module u_alu $end
+$var wire 32 . b [31:0] $end
+$var wire 4 / alu_ctrl [3:0] $end
+$var wire 32 0 a [31:0] $end
+$var reg 32 1 result [31:0] $end
+$upscope $end
+$scope module u_control $end
+$var wire 3 2 funct3 [2:0] $end
+$var wire 1 3 funct7_5 $end
+$var wire 7 4 opcode [6:0] $end
+$var reg 4 5 alu_ctrl [3:0] $end
+$var reg 1 * alu_src $end
+$var reg 1 # reg_we $end
+$upscope $end
+$scope module u_imem $end
+$var wire 32 6 instr [31:0] $end
+$var wire 32 7 addr [31:0] $end
+$upscope $end
+$scope module u_imm_gen $end
+$var wire 32 8 instr [31:0] $end
+$var wire 32 9 imm [31:0] $end
+$upscope $end
+$scope module u_pc $end
+$var wire 1 ! clk $end
+$var wire 32 : pc_next [31:0] $end
+$var wire 1 " rst $end
+$var reg 32 ; pc [31:0] $end
+$upscope $end
+$scope module u_regfile $end
+$var wire 1 ! clk $end
+$var wire 5 < rd [4:0] $end
+$var wire 5 = rs1 [4:0] $end
+$var wire 5 > rs2 [4:0] $end
+$var wire 1 " rst $end
+$var wire 32 ? wd [31:0] $end
+$var wire 1 # we $end
+$var wire 32 @ rd2 [31:0] $end
+$var wire 32 A rd1 [31:0] $end
+$var integer 32 B i [31:0] $end
+$upscope $end
+$upscope $end
+$scope task check $end
+$var reg 32 C exp [31:0] $end
+$var reg 32 D got [31:0] $end
+$var reg 64 E name [63:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx E
+bx D
+bx C
+b100000 B
+b0 A
+b0 @
+b1010 ?
+b1010 >
+b0 =
+b1 <
+b0 ;
+b100 :
+b1010 9
+b101000000000000010010011 8
+b0 7
+b101000000000000010010011 6
+b0 5
+b10011 4
+03
+b0 2
+b1010 1
+b0 0
+b0 /
+b1010 .
+b1010 -
+b0 ,
+b1010 +
+1*
+b1010 )
+b101000000000000010010011 (
+b0 '
+b100 &
+b0 %
+b0 $
+1#
+1"
+0!
+$end
+#5000
+b100000 B
+1!
+#10000
+0!
+#12000
+0"
+#15000
+b11111111111111111111111111111011 +
+b11111111111111111111111111111011 1
+b11111111111111111111111111111011 ?
+b11111111111111111111111111111011 -
+b11111111111111111111111111111011 .
+1*
+1#
+b11111111111111111111111111111011 )
+b11111111111111111111111111111011 9
+b10 <
+b11011 >
+13
+b11111111101100000000000100010011 (
+b11111111101100000000000100010011 6
+b11111111101100000000000100010011 8
+b1000 &
+b1000 :
+b100 '
+b100 7
+b100 ;
+1!
+#20000
+0!
+#25000
+b101 +
+b101 1
+b101 ?
+b11111111111111111111111111111011 $
+b11111111111111111111111111111011 @
+b1010 %
+b1010 0
+b1010 A
+0*
+1#
+b10 )
+b10 9
+b11 <
+b10 >
+b1 =
+03
+b110011 4
+b1000001000000110110011 (
+b1000001000000110110011 6
+b1000001000000110110011 8
+b1100 &
+b1100 :
+b1000 '
+b1000 7
+b1000 ;
+1!
+#30000
+0!
+#35000
+b10 +
+b10 1
+b10 ?
+b110 -
+b110 .
+b0 $
+b0 @
+b111 ,
+b111 /
+b111 5
+1*
+1#
+b110 )
+b110 9
+b100 <
+b110 >
+b111 2
+b10011 4
+b11000001111001000010011 (
+b11000001111001000010011 6
+b11000001111001000010011 8
+b10000 &
+b10000 :
+b1100 '
+b1100 7
+b1100 ;
+1!
+#40000
+0!
+#45000
+b11111111111111111111111111111101 +
+b11111111111111111111111111111101 1
+b11111111111111111111111111111101 ?
+b10000000001 -
+b10000000001 .
+b1010 $
+b1010 @
+b11111111111111111111111111111011 %
+b11111111111111111111111111111011 0
+b11111111111111111111111111111011 A
+1*
+b1101 ,
+b1101 /
+b1101 5
+1#
+b10000000001 )
+b10000000001 9
+b101 <
+b1 >
+b10 =
+13
+b101 2
+b1000000000100010101001010010011 (
+b1000000000100010101001010010011 6
+b1000000000100010101001010010011 8
+b10100 &
+b10100 :
+b10000 '
+b10000 7
+b10000 ;
+1!
+#50000
+0!
+#55000
+bx +
+bx 1
+bx ?
+bx -
+bx .
+bx $
+bx @
+bx %
+bx 0
+bx A
+0*
+b0 ,
+b0 /
+b0 5
+0#
+bx )
+bx 9
+bx <
+bx >
+bx =
+x3
+bx 2
+bx 4
+bx (
+bx 6
+bx 8
+b11000 &
+b11000 :
+b10100 '
+b10100 7
+b10100 ;
+1!
+#60000
+0!
+#62000
+b1111000001101010010000001110011011100100110000101101001 E
+b11111111111111111111111111111101 C
+b11111111111111111111111111111101 D

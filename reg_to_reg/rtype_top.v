@@ -49,11 +49,10 @@ module rtype_top (
 
     //ALU
     alu u_alu (
-        // TODO: all 4 ports yourself
         .a(rd1),
         .b(rd2),
-        .alu_ctrl(alu_result),
-        .result(result)
+        .alu_ctrl(alu_ctrl),
+        .result(alu_result)
     );
 
 endmodule

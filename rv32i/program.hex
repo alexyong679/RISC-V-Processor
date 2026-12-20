@@ -1,0 +1,16 @@
+00000513  // 0x00 addi x10, x0, 0       sum = 0
+00100593  // 0x04 addi x11, x0, 1       i = 1
+00B00613  // 0x08 addi x12, x0, 11      limit = 11
+02C000EF  // 0x0C loop: jal x1, func    call add, x1 = 0x10
+00158593  // 0x10 addi x11, x11, 1      i++
+FEC5CCE3  // 0x14 blt x11, x12, loop    if i < 11 goto loop
+10000693  // 0x18 addi x13, x0, 256     address 256
+00A6A023  // 0x1C sw   x10, 0(x13)      mem[256] = 55
+0006A703  // 0x20 lw   x14, 0(x13)      x14 = 55
+0006C783  // 0x24 lbu  x15, 0(x13)      x15 = 55
+00271813  // 0x28 slli x16, x14, 2      x16 = 220
+ABCDE8B7  // 0x2C lui  x17, 0xABCDE     x17 = 0xABCDE000
+00000917  // 0x30 auipc x18, 0          x18 = 0x30
+0000006F  // 0x34 halt: jal x0, 0       loop forever (stop)
+00B50533  // 0x38 func: add x10, x10, x11
+00008067  // 0x3C jalr x0, 0(x1)        return

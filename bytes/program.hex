@@ -1,0 +1,12 @@
+DDCCC2B7  // 0x00 lui  x5, 0xDDCCC
+BAA28293  // 0x04 addi x5, x5, -0x456   -> x5 = 0xDDCCBBAA
+04000113  // 0x08 addi x2, x0, 64       -> base address
+00512023  // 0x0C sw   x5, 0(x2)        mem = DDCCBBAA
+00110303  // 0x10 lb   x6, 1(x2)        -> FFFFFFBB
+00114383  // 0x14 lbu  x7, 1(x2)        -> 000000BB
+00211403  // 0x18 lh   x8, 2(x2)        -> FFFFDDCC
+00215483  // 0x1C lhu  x9, 2(x2)        -> 0000DDCC
+07700513  // 0x20 addi x10, x0, 0x77
+00A101A3  // 0x24 sb   x10, 3(x2)       mem = 77CCBBAA
+00A11023  // 0x28 sh   x10, 0(x2)       mem = 77CC0077
+00012583  // 0x2C lw   x11, 0(x2)       -> 77CC0077

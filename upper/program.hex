@@ -1,0 +1,16 @@
+123450B7  // 0x00 lui   x1, 0x12345
+67808093  // 0x04 addi  x1, x1, 0x678
+00001117  // 0x08 auipc x2, 1
+FFFFF1B7  // 0x0C lui   x3, 0xFFFFF
+00000217  // 0x10 auipc x4, 0
+FFF00293  // 0x14 addi  x5, x0, -1
+00100313  // 0x18 addi  x6, x0, 1
+0062C463  // 0x1C blt   x5, x6, +8
+00100393  // 0x20 addi  x7, x0, 1  (skipped)
+0062E463  // 0x24 bltu  x5, x6, +8
+00100413  // 0x28 addi  x8, x0, 1
+00535463  // 0x2C bge   x6, x5, +8
+00100493  // 0x30 addi  x9, x0, 1  (skipped)
+00537463  // 0x34 bgeu  x6, x5, +8
+00100513  // 0x38 addi  x10, x0, 1
+00700593  // 0x3C addi  x11, x0, 7

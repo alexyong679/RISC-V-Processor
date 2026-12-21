@@ -1,0 +1,438 @@
+$date
+	Sun Dec 20 00:05:01 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module jump_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$var integer 32 # errors [31:0] $end
+$scope module dut $end
+$var wire 1 ! clk $end
+$var wire 32 $ jalr_target [31:0] $end
+$var wire 1 " rst $end
+$var wire 1 % take_branch $end
+$var wire 32 & wb_data [31:0] $end
+$var wire 1 ' reg_we $end
+$var wire 32 ( rd2 [31:0] $end
+$var wire 32 ) rd1 [31:0] $end
+$var wire 32 * pc_target [31:0] $end
+$var wire 32 + pc_plus4 [31:0] $end
+$var wire 32 , pc_next [31:0] $end
+$var wire 32 - pc [31:0] $end
+$var wire 1 . mem_we $end
+$var wire 1 / mem_to_reg $end
+$var wire 32 0 mem_rdata [31:0] $end
+$var wire 1 1 jump $end
+$var wire 1 2 jalr $end
+$var wire 32 3 instr [31:0] $end
+$var wire 32 4 imm [31:0] $end
+$var wire 3 5 funct3 [2:0] $end
+$var wire 1 6 equal $end
+$var wire 1 7 cond $end
+$var wire 1 8 branch $end
+$var wire 1 9 alu_src $end
+$var wire 32 : alu_result [31:0] $end
+$var wire 4 ; alu_ctrl [3:0] $end
+$var wire 32 < alu_b [31:0] $end
+$scope module u_alu $end
+$var wire 32 = b [31:0] $end
+$var wire 4 > alu_ctrl [3:0] $end
+$var wire 32 ? a [31:0] $end
+$var reg 32 @ result [31:0] $end
+$upscope $end
+$scope module u_control $end
+$var wire 3 A funct3 [2:0] $end
+$var wire 1 B funct7_5 $end
+$var wire 7 C opcode [6:0] $end
+$var reg 4 D alu_ctrl [3:0] $end
+$var reg 1 9 alu_src $end
+$var reg 1 8 branch $end
+$var reg 1 2 jalr $end
+$var reg 1 1 jump $end
+$var reg 1 / mem_to_reg $end
+$var reg 1 . mem_we $end
+$var reg 1 ' reg_we $end
+$upscope $end
+$scope module u_dmem $end
+$var wire 32 E addr [31:0] $end
+$var wire 1 ! clk $end
+$var wire 32 F rd [31:0] $end
+$var wire 1 . we $end
+$var wire 32 G wd [31:0] $end
+$upscope $end
+$scope module u_imem $end
+$var wire 32 H instr [31:0] $end
+$var wire 32 I addr [31:0] $end
+$upscope $end
+$scope module u_imm_gen $end
+$var wire 32 J instr [31:0] $end
+$var reg 32 K imm [31:0] $end
+$upscope $end
+$scope module u_pc $end
+$var wire 1 ! clk $end
+$var wire 32 L pc_next [31:0] $end
+$var wire 1 " rst $end
+$var reg 32 M pc [31:0] $end
+$upscope $end
+$scope module u_regfile $end
+$var wire 1 ! clk $end
+$var wire 5 N rd [4:0] $end
+$var wire 5 O rs1 [4:0] $end
+$var wire 5 P rs2 [4:0] $end
+$var wire 1 " rst $end
+$var wire 32 Q wd [31:0] $end
+$var wire 1 ' we $end
+$var wire 32 R rd2 [31:0] $end
+$var wire 32 S rd1 [31:0] $end
+$var integer 32 T i [31:0] $end
+$upscope $end
+$upscope $end
+$scope task check $end
+$var reg 32 U expected [31:0] $end
+$var reg 5 V r [4:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx V
+bx U
+bx T
+bx S
+bx R
+bx Q
+bx P
+bx O
+bx N
+bx M
+bx L
+bx K
+bx J
+bx I
+bx H
+bx G
+bx F
+bx E
+bx D
+bx C
+xB
+bx A
+bx @
+bx ?
+bx >
+bx =
+bx <
+bx ;
+bx :
+x9
+x8
+x7
+x6
+bx 5
+bx 4
+bx 3
+x2
+x1
+bx 0
+x/
+x.
+bx -
+bx ,
+bx +
+bx *
+bx )
+bx (
+x'
+bx &
+x%
+bx0 $
+b0 #
+1"
+0!
+$end
+#5000
+b101 &
+b101 Q
+b100 $
+17
+b100 ,
+b100 L
+0%
+b101 :
+b101 @
+b101 E
+b101 <
+b101 =
+16
+b0 (
+b0 G
+b0 R
+b0 )
+b0 ?
+b0 S
+02
+01
+08
+0/
+0.
+b0 ;
+b0 >
+b0 D
+19
+1'
+b101 *
+b101 4
+b101 K
+b1 N
+b101 P
+b0 O
+0B
+b0 A
+b10011 C
+b0 5
+b10100000000000010010011 3
+b10100000000000010010011 H
+b10100000000000010010011 J
+b100 +
+b0 -
+b0 I
+b0 M
+b100000 T
+1!
+#10000
+0!
+#12000
+0"
+#15000
+b0 $
+b1000 &
+b1000 Q
+b0 :
+b0 @
+b0 E
+b0 <
+b0 =
+11
+09
+1'
+b1000 4
+b1000 K
+b10 N
+b1000 P
+b1101111 C
+b1100 ,
+b1100 L
+b100000000000000101101111 3
+b100000000000000101101111 H
+b100000000000000101101111 J
+b1100 *
+b1000 +
+b100 -
+b100 I
+b100 M
+1!
+#20000
+0!
+#25000
+b11000 $
+b11000 :
+b11000 @
+b11000 E
+b11000 <
+b11000 =
+19
+01
+1'
+b11000 4
+b11000 K
+b11 N
+b11000 P
+b10011 C
+b10000 ,
+b10000 L
+b1100000000000000110010011 3
+b1100000000000000110010011 H
+b1100000000000000110010011 J
+b11000 &
+b11000 Q
+b100100 *
+b10000 +
+b1100 -
+b1100 I
+b1100 M
+1!
+#30000
+0!
+#35000
+b10100 &
+b10100 Q
+07
+b0 <
+b0 =
+06
+b11000 )
+b11000 ?
+b11000 S
+12
+19
+1'
+b0 4
+b0 K
+b100 N
+b0 P
+b11 O
+b1100111 C
+b11000 ,
+b11000 L
+b11000001001100111 3
+b11000001001100111 H
+b11000001001100111 J
+b10000 *
+b10100 +
+b10000 -
+b10000 I
+b10000 M
+1!
+#40000
+0!
+#45000
+b110 $
+17
+b111 :
+b111 @
+b111 E
+b11100 ,
+b11100 L
+b111 <
+b111 =
+16
+b0 )
+b0 ?
+b0 S
+02
+19
+1'
+b111 4
+b111 K
+b101 N
+b111 P
+b0 O
+b10011 C
+b11100000000001010010011 3
+b11100000000001010010011 H
+b11100000000001010010011 J
+b111 &
+b111 Q
+b11111 *
+b11100 +
+b11000 -
+b11000 I
+b11000 M
+1!
+#50000
+0!
+#55000
+bx &
+bx Q
+bx0 $
+bx :
+bx @
+bx E
+bx <
+bx =
+bx (
+bx G
+bx R
+x6
+bx )
+bx ?
+bx S
+09
+0'
+x7
+b0 4
+b0 K
+bx N
+bx P
+bx O
+xB
+bx A
+bx C
+bx 5
+b100000 ,
+b100000 L
+bx 3
+bx H
+bx J
+b11100 *
+b100000 +
+b11100 -
+b11100 I
+b11100 M
+1!
+#60000
+0!
+#65000
+b100100 ,
+b100100 L
+b100000 *
+b100100 +
+b100000 -
+b100000 I
+b100000 M
+1!
+#70000
+0!
+#75000
+b101000 ,
+b101000 L
+b100100 *
+b101000 +
+b100100 -
+b100100 I
+b100100 M
+1!
+#80000
+0!
+#85000
+b101100 ,
+b101100 L
+b101000 *
+b101100 +
+b101000 -
+b101000 I
+b101000 M
+1!
+#90000
+0!
+#95000
+b110000 ,
+b110000 L
+b101100 *
+b110000 +
+b101100 -
+b101100 I
+b101100 M
+1!
+#100000
+0!
+#105000
+b110100 ,
+b110100 L
+b110000 *
+b110100 +
+b110000 -
+b110000 I
+b110000 M
+1!
+#106000
+b111 U
+b101 V

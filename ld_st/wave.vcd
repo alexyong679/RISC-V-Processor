@@ -1,0 +1,306 @@
+$date
+	Sat Dec 05 19:56:09 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module ld_st_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module dut $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 32 # wb_data [31:0] $end
+$var wire 1 $ reg_we $end
+$var wire 32 % rd2 [31:0] $end
+$var wire 32 & rd1 [31:0] $end
+$var wire 32 ' pc_next [31:0] $end
+$var wire 32 ( pc [31:0] $end
+$var wire 1 ) mem_we $end
+$var wire 1 * mem_to_reg $end
+$var wire 32 + mem_rdata [31:0] $end
+$var wire 32 , instr [31:0] $end
+$var wire 32 - imm [31:0] $end
+$var wire 1 . alu_src $end
+$var wire 32 / alu_result [31:0] $end
+$var wire 4 0 alu_ctrl [3:0] $end
+$var wire 32 1 alu_b [31:0] $end
+$scope module u_alu $end
+$var wire 32 2 b [31:0] $end
+$var wire 4 3 alu_ctrl [3:0] $end
+$var wire 32 4 a [31:0] $end
+$var reg 32 5 result [31:0] $end
+$upscope $end
+$scope module u_control $end
+$var wire 3 6 funct3 [2:0] $end
+$var wire 1 7 funct7_5 $end
+$var wire 7 8 opcode [6:0] $end
+$var reg 4 9 alu_ctrl [3:0] $end
+$var reg 1 . alu_src $end
+$var reg 1 * mem_to_reg $end
+$var reg 1 ) mem_we $end
+$var reg 1 $ reg_we $end
+$upscope $end
+$scope module u_dmem $end
+$var wire 32 : addr [31:0] $end
+$var wire 1 ! clk $end
+$var wire 32 ; rd [31:0] $end
+$var wire 1 ) we $end
+$var wire 32 < wd [31:0] $end
+$upscope $end
+$scope module u_imem $end
+$var wire 32 = instr [31:0] $end
+$var wire 32 > addr [31:0] $end
+$upscope $end
+$scope module u_imm_gen $end
+$var wire 32 ? instr [31:0] $end
+$var reg 32 @ imm [31:0] $end
+$upscope $end
+$scope module u_pc $end
+$var wire 1 ! clk $end
+$var wire 32 A pc_next [31:0] $end
+$var wire 1 " rst $end
+$var reg 32 B pc [31:0] $end
+$upscope $end
+$scope module u_regfile $end
+$var wire 1 ! clk $end
+$var wire 5 C rd [4:0] $end
+$var wire 5 D rs1 [4:0] $end
+$var wire 5 E rs2 [4:0] $end
+$var wire 1 " rst $end
+$var wire 32 F wd [31:0] $end
+$var wire 1 $ we $end
+$var wire 32 G rd2 [31:0] $end
+$var wire 32 H rd1 [31:0] $end
+$var integer 32 I i [31:0] $end
+$upscope $end
+$upscope $end
+$scope task check $end
+$var reg 32 J exp [31:0] $end
+$var reg 32 K got [31:0] $end
+$var reg 64 L name [63:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx L
+bx K
+bx J
+bx I
+bx H
+bx G
+bx F
+bx E
+bx D
+bx C
+bx B
+bx A
+bx @
+bx ?
+bx >
+bx =
+bx <
+bx ;
+bx :
+bx 9
+bx 8
+x7
+bx 6
+bx 5
+bx 4
+bx 3
+bx 2
+bx 1
+bx 0
+bx /
+x.
+bx -
+bx ,
+bx +
+x*
+x)
+bx (
+bx '
+bx &
+bx %
+x$
+bx #
+1"
+0!
+$end
+#5000
+b10000 #
+b10000 F
+b10000 /
+b10000 5
+b10000 :
+b10000 1
+b10000 2
+b0 %
+b0 <
+b0 G
+b0 &
+b0 4
+b0 H
+0*
+0)
+b0 0
+b0 3
+b0 9
+1.
+1$
+b10000 -
+b10000 @
+b10 C
+b10000 E
+b0 D
+07
+b0 6
+b10011 8
+b1000000000000000100010011 ,
+b1000000000000000100010011 =
+b1000000000000000100010011 ?
+b100 '
+b100 A
+b0 (
+b0 >
+b0 B
+b100000 I
+1!
+#10000
+0!
+#12000
+0"
+#15000
+b101010 #
+b101010 F
+b101010 /
+b101010 5
+b101010 :
+b101010 1
+b101010 2
+b101010 -
+b101010 @
+b101 C
+b1010 E
+b10101000000000001010010011 ,
+b10101000000000001010010011 =
+b10101000000000001010010011 ?
+b1000 '
+b1000 A
+b100 (
+b100 >
+b100 B
+1!
+#20000
+0!
+#25000
+b11000 #
+b11000 F
+b11000 /
+b11000 5
+b11000 :
+b1000 1
+b1000 2
+b101010 %
+b101010 <
+b101010 G
+b10000 &
+b10000 4
+b10000 H
+1)
+1.
+0$
+b1000 -
+b1000 @
+b1000 C
+b101 E
+b10 D
+b10 6
+b100011 8
+b10100010010010000100011 ,
+b10100010010010000100011 =
+b10100010010010000100011 ?
+b1100 '
+b1100 A
+b1000 (
+b1000 >
+b1000 B
+1!
+#30000
+0!
+#35000
+b101010 #
+b101010 F
+b0 %
+b0 <
+b0 G
+1*
+1$
+0)
+1.
+b11 C
+b1000 E
+b11 8
+b100000010010000110000011 ,
+b100000010010000110000011 =
+b100000010010000110000011 ?
+b101010 +
+b101010 ;
+b10000 '
+b10000 A
+b1100 (
+b1100 >
+b1100 B
+1!
+#40000
+0!
+#45000
+bx +
+bx ;
+bx /
+bx 5
+bx :
+bx #
+bx F
+bx 1
+bx 2
+bx %
+bx <
+bx G
+bx &
+bx 4
+bx H
+0*
+0.
+0$
+b0 -
+b0 @
+bx C
+bx E
+bx D
+x7
+bx 6
+bx 8
+bx ,
+bx =
+bx ?
+b10100 '
+b10100 A
+b10000 (
+b10000 >
+b10000 B
+1!
+#50000
+0!
+#52000
+b110110101100101011011010011001000110100 L
+b101010 J
+b101010 K
